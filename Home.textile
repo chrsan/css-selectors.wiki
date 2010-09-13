@@ -47,6 +47,7 @@ h3. Supported selectors
 h3. TODO
 
 * Namespace support
+* Better error reporting on scanner errors.
 * ...
 
 h2. Example usage
