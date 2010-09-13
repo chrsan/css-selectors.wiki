@@ -65,3 +65,7 @@ easier for other implementations that doesn't use the DOM to base their implemen
 @NodeSelector@ interface which uses generic types.
 
 Please see the Javadoc or source code for more information.
+
+h2. Build instructions
+
+This project is built using "Maven":http://maven.apache.org.
