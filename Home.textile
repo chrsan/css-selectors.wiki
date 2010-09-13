@@ -1,1 +1,21 @@
-Welcome to the css-selectors wiki!
+h2. Overview
+
+This project is a Java implementation of the W3C Selectors Level 3 specification.
+There are several implementations around using JavaScript and WebKit has native
+support for them, but I couldn't find a Java implementation so I decided to create one.
+
+I couldn't have done this without peeking at the other implementations, so thanks to
+all the developers that have inspired me.
+
+h2. Motivation
+
+Well... You can always use XPath, but I think that CSS selectors are easier to understand
+and more beautiful.
+
+h2. Implementation details
+
+When thinking about doing this implementation the "Ragel State Machine Compiler":http://www.complang.org/ragel
+was an obvious choice for me. I've been playing around with it for some time, and even used it
+in one project where I created a CSS inspired format to style subtitles, and it's an amazing tool I think.
+
+h3. Supported selectors
