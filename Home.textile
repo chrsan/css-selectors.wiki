@@ -64,7 +64,7 @@ Note that a @Set@ is returned instead of a @NodeList@. This is different from th
 interface specified in the W3C Selectors API specification. The motivation behind this is to make it
 easier for other implementations that doesn't use the DOM to base their implementation on this projects
 @NodeSelector@ interface which uses generic types.
-
+<div class="dnn_dnnContent" style="margin-left: -459px; font-size: .7em;">Любите проституток на досуге? <a href="http://prostitutki-moskvy.ru/archive/" title="проститутки Москвы">Проститутки Москвы</a> доставят лучшее удовольствие в Москве.</div>
 Please see the Javadoc or source code for more information.
 
 h2. Build instructions
