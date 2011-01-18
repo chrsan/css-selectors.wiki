@@ -26,6 +26,7 @@ h3. Supported selectors
 * @E[foo$="bar"]@ an E element whose "foo" attribute value ends exactly with the string "bar"
 * @E[foo*="bar"]@ an E element whose "foo" attribute value contains the substring "bar"
 * @E[foo|="en"]@ an E element whose "foo" attribute has a hyphen-separated list of values beginning (from the left) with "en"
+* @E:root@ an E element, root of the document
 * @E:nth-child(n)@ an E element, the n-th child of its parent
 * @E:nth-last-child(n)@ an E element, the n-th child of its parent, counting from the last one
 * @E:nth-of-type(n)@ an E element, the n-th sibling of its type
